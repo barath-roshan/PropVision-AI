@@ -1,0 +1,14 @@
+models:
+  realesrgan:
+    model_name: "RealESRGAN_x4plus"
+    model_path: "models/RealESRGAN_x4plus.pth"
+    scale: 4
+  gfpgan:
+    model_path: "models/GFPGANv1.4.pth"
+    upscale: 2
+    arch: "clean"
+    channel_multiplier: 2
+embeddings:
+  clip_model: "openai/clip-vit-base-patch32"
+  collection_name: "property_images"
+  vector_size: 512
